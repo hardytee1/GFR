@@ -1,0 +1,44 @@
+[
+  {
+    "attachments" : [
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "F4482D15-4F14-4240-939B-3E2C9871E8CE",
+        "deviceName" : "iPhone 17 Pro",
+        "exportedFileName" : "A9949FEA-4BFB-4981-9614-A63C5656D5DB.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "ordinary-above-main_0_62FA91C4-58A0-4953-B44C-953E6B5D8C64.png",
+        "timestamp" : 1786783087.58
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "F4482D15-4F14-4240-939B-3E2C9871E8CE",
+        "deviceName" : "iPhone 17 Pro",
+        "exportedFileName" : "A83764C7-48DB-461C-874A-DDBDCDDD23FA.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "tiny-above-details_0_6BE60388-810C-4479-9112-1BEF36A62F36.png",
+        "timestamp" : 1786783071.474
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "F4482D15-4F14-4240-939B-3E2C9871E8CE",
+        "deviceName" : "iPhone 17 Pro",
+        "exportedFileName" : "57FDAA23-2FA6-492A-B5EA-31F92EFF5DAD.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "tiny-above-main_0_06B3C1B0-D9D4-4150-8180-ED6A6ACB184B.png",
+        "timestamp" : 1786783060.795
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "F4482D15-4F14-4240-939B-3E2C9871E8CE",
+        "deviceName" : "iPhone 17 Pro",
+        "exportedFileName" : "7962FF16-933F-4E92-9596-221D1C65C229.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "tiny-below-main_0_6B8EDECA-4B47-4B57-B2EB-3EE214C03F9C.png",
+        "timestamp" : 1786783043.159
+      }
+    ],
+    "testIdentifier" : "VerificationScreenshotUITests/testCaptureRequiredBoundaryScreenshots()",
+    "testIdentifierURL" : "test://com.apple.xcode/GFRApp/GFRAppUITests/VerificationScreenshotUITests/testCaptureRequiredBoundaryScreenshots"
+  }
+]

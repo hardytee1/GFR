@@ -1,0 +1,5 @@
+Query chain:
+ →Find: Target Application 'com.hardytee.GFRApp'
+  ↪︎Find: Descendants matching type Any
+    ↪︎Find: Elements matching predicate '"calculator.validation" IN identifiers'
+      ↪︎Find: First Match

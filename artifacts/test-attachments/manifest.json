@@ -1,0 +1,149 @@
+[
+  {
+    "attachments" : [
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "F4482D15-4F14-4240-939B-3E2C9871E8CE",
+        "deviceName" : "iPhone 17 Pro",
+        "exportedFileName" : "DDE2DDCF-DD6C-4167-BE12-937E1E740A04.txt",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "App UI hierarchy for com.hardytee_0_C46D98C0-5061-4FFD-B027-28B2BF9CA27F.GFRApp",
+        "timestamp" : 1786183458.718
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "F4482D15-4F14-4240-939B-3E2C9871E8CE",
+        "deviceName" : "iPhone 17 Pro",
+        "exportedFileName" : "A2303791-2497-4887-B2BF-A8A740E404F5",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "UI Snapshot 2026-08-08 at 06.04.18 PM",
+        "timestamp" : 1786183458.718
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "F4482D15-4F14-4240-939B-3E2C9871E8CE",
+        "deviceName" : "iPhone 17 Pro",
+        "exportedFileName" : "1A213C05-9606-49F5-814B-8D302B5D7A9B.txt",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "Debug description for `\"calculator.validation\" Any`_0_98A14A8F-48FC-4F47-A6E0-A0AA0759FBA5.txt",
+        "timestamp" : 1786183458.601
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "F4482D15-4F14-4240-939B-3E2C9871E8CE",
+        "deviceName" : "iPhone 17 Pro",
+        "exportedFileName" : "ABC2ECF0-A248-4D3E-9431-138F03468965.txt",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "Debug description for `\"calculator.validation\" Any`_0_6B917B61-1D83-485A-A040-8571CB7B67B8.txt",
+        "timestamp" : 1786183457.673
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "F4482D15-4F14-4240-939B-3E2C9871E8CE",
+        "deviceName" : "iPhone 17 Pro",
+        "exportedFileName" : "3C99B344-A7CA-4D71-BE63-3CF00211421E.txt",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "Debug description for `\"calculator.validation\" Any`_0_CEAC9133-095C-4422-A173-38E12D1A7989.txt",
+        "timestamp" : 1786183456.698
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "F4482D15-4F14-4240-939B-3E2C9871E8CE",
+        "deviceName" : "iPhone 17 Pro",
+        "exportedFileName" : "4809D082-C856-498B-A0D0-8C8F9785A97D.txt",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "Debug description for `\"calculator.validation\" Any`_0_1A6E042B-D8F0-4264-A215-FDD97BAF527A.txt",
+        "timestamp" : 1786183455.618
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "F4482D15-4F14-4240-939B-3E2C9871E8CE",
+        "deviceName" : "iPhone 17 Pro",
+        "exportedFileName" : "B8D4DA68-FC4B-45F7-9457-41B85CC52090.txt",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "Debug description for `\"calculator.validation\" Any`_0_9CF422A0-97BA-4713-AC74-889B83B0DEE0.txt",
+        "timestamp" : 1786183454.683
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "F4482D15-4F14-4240-939B-3E2C9871E8CE",
+        "deviceName" : "iPhone 17 Pro",
+        "exportedFileName" : "80588980-154F-49AB-827C-8B0FBB47D74E",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "Synthesized Event 2026-08-08 at 06.04.13 PM",
+        "timestamp" : 1786183453.435
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "F4482D15-4F14-4240-939B-3E2C9871E8CE",
+        "deviceName" : "iPhone 17 Pro",
+        "exportedFileName" : "42CB6BC0-79C9-4AF2-8728-D9FF920C368A",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "Synthesized Event 2026-08-08 at 06.04.12 PM",
+        "timestamp" : 1786183452.419
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "F4482D15-4F14-4240-939B-3E2C9871E8CE",
+        "deviceName" : "iPhone 17 Pro",
+        "exportedFileName" : "47F47E99-DF4D-4563-A6C7-8297FFEAD41C.mp4",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "Screen Recording 2026-08-08 at 06.04.06 PM.mp4",
+        "timestamp" : 1786183446.809
+      }
+    ],
+    "testIdentifier" : "CalculatorUITests/testInvalidMeasurementShowsValidationAndHidesResult()",
+    "testIdentifierURL" : "test://com.apple.xcode/GFRApp/GFRAppUITests/CalculatorUITests/testInvalidMeasurementShowsValidationAndHidesResult"
+  },
+  {
+    "attachments" : [
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "F4482D15-4F14-4240-939B-3E2C9871E8CE",
+        "deviceName" : "iPhone 17 Pro",
+        "exportedFileName" : "5039E5F0-9BF5-4F45-9A74-F50D25B32733.txt",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "App UI hierarchy for com.hardytee_0_4ED7EDC2-8EE8-45E7-A94C-2B3A4CE48C2C.GFRApp",
+        "timestamp" : 1786183465.254
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "F4482D15-4F14-4240-939B-3E2C9871E8CE",
+        "deviceName" : "iPhone 17 Pro",
+        "exportedFileName" : "D4E49E60-BACC-4829-8E29-67D1BAFDC382",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "UI Snapshot 2026-08-08 at 06.04.25 PM",
+        "timestamp" : 1786183465.254
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "F4482D15-4F14-4240-939B-3E2C9871E8CE",
+        "deviceName" : "iPhone 17 Pro",
+        "exportedFileName" : "793764E6-7140-4DE7-B8C8-815966EA78E9.txt",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "Debug description for `\"87,43\" StaticText`_0_42CFA91D-064C-4F77-B312-81402EE377E4.txt",
+        "timestamp" : 1786183465.214
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "F4482D15-4F14-4240-939B-3E2C9871E8CE",
+        "deviceName" : "iPhone 17 Pro",
+        "exportedFileName" : "8A6A7F0E-03A0-404B-B286-9132F59CF6F8.txt",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "Debug description for `\"87,43\" StaticText`_0_FBC3246B-0BB1-4429-8509-B809512697A6.txt",
+        "timestamp" : 1786183464.288
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "F4482D15-4F14-4240-939B-3E2C9871E8CE",
+        "deviceName" : "iPhone 17 Pro",
+        "exportedFileName" : "605A2830-5FC9-4C8D-B955-02E7A64B2704.mp4",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "Screen Recording 2026-08-08 at 06.04.18 PM.mp4",
+        "timestamp" : 1786183458.981
+      }
+    ],
+    "testIdentifier" : "CalculatorUITests/testSampleCalculationDisplaysResultAndOpensDetails()",
+    "testIdentifierURL" : "test://com.apple.xcode/GFRApp/GFRAppUITests/CalculatorUITests/testSampleCalculationDisplaysResultAndOpensDetails"
+  }
+]

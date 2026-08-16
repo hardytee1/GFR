@@ -1,0 +1,60 @@
+Application, 0x115aab340, pid: 32614, label: 'e-LFG Pediatrik' <App element pid: 32614>
+  Window (Main), 0x115aab480, {{0.0, 0.0}, {402.0, 874.0}} <AX element pid: 32614, elementOrHash.elementID: 4360603648.4>
+    Other, 0x115aab5c0, {{0.0, 0.0}, {402.0, 874.0}} <AX element pid: 32614, elementOrHash.elementID: 4422337536.5>
+      Other, 0x115aab700, {{0.0, 0.0}, {402.0, 874.0}} <AX element pid: 32614, elementOrHash.elementID: 4421647360.6>
+        Other, 0x115aab840, {{0.0, 0.0}, {402.0, 874.0}} <AX element pid: 32614, elementOrHash.elementID: 4360602624.7>
+          Other, 0x115aab980, {{0.0, 0.0}, {402.0, 874.0}} <AX element pid: 32614, elementOrHash.elementID: 4421470848.8>
+            Other, 0x115aabac0, {{0.0, 0.0}, {402.0, 874.0}} <AX element pid: 32614, elementOrHash.elementID: 4422016000.9>
+              NavigationBar, 0x115aabc00, {{0.0, 62.0}, {402.0, 54.0}}, identifier: '_TtGC7SwiftUI32NavigationStackHosting' <AX element pid: 32614, elementOrHash.elementID: 4423286784.10>
+                Other, 0x115aabd40, {{346.0, 66.0}, {36.0, 36.0}}, identifier: 'calculator.infoButton', label: 'Informasi' <AX element pid: 32614, elementOrHash.elementID: 4360592896.13>
+                  Other, 0x115aabe80, {{346.0, 66.0}, {36.0, 36.0}} <AX element pid: 32614, elementOrHash.elementID: 4420888640.16>
+                    Button, 0x115a08780, {{347.0, 66.0}, {34.0, 36.0}}, identifier: 'calculator.infoButton', label: 'Informasi' <AX element pid: 32614, elementOrHash.elementID: 4420888192.18>
+              Other, 0x115a088c0, {{0.0, 0.0}, {402.0, 874.0}} <AX element pid: 32614, elementOrHash.elementID: 4422016896.11>
+                Other, 0x115a09540, {{0.0, 0.0}, {402.0, 874.0}} <AX element pid: 32614, elementOrHash.elementID: 4420893568.14>
+                  Other, 0x115b80000, {{0.0, 0.0}, {402.0, 874.0}} <AX element pid: 32614, elementOrHash.elementID: 4360568832.17>
+                    Other, 0x115b80140, {{0.0, 0.0}, {402.0, 874.0}} <AX element pid: 32614, elementOrHash.elementID: 4421487232.19>
+                      ScrollView, 0x115b80280, {{0.0, 0.0}, {402.0, 874.0}} <AX element pid: 32614, elementOrHash.elementID: 4360145920.20>
+                        Other, 0x115b803c0, {{0.0, 0.0}, {402.0, 874.0}} <AX element pid: 32614, elementOrHash.elementID: 4422020480.21>
+                          Other, 0x115b80500, {{0.0, 0.0}, {402.0, 170.8}} <AX element pid: 32614, elementOrHash.elementID: 4361892992.25>
+                        Other, 0x115b80640, {{0.0, 0.0}, {402.0, 874.0}} <AX element pid: 32614, elementOrHash.elementID: 4422020032.22>
+                        Other, 0x115b80780, {{0.0, 116.0}, {402.0, 968.3}} <AX element pid: 32614, elementOrHash.elementID: 4422342144.23>
+                          StaticText, 0x115b808c0, {{16.0, 116.0}, {248.0, 40.7}}, label: 'e-LFG Pediatrik' <AX element pid: 32614, elementOrHash.elementID: 4421471296.26>
+                          StaticText, 0x115b80a00, {{19.7, 180.7}, {331.0, 55.7}}, identifier: 'calculator.methodNotice', label: 'Catatan metode. Metode lama dari lembar kerja, belum divalidasi secara klinis' <AX element pid: 32614, elementOrHash.elementID: 4421473984.27>
+                            Image, 0x115b80b40, {{19.7, 185.0}, {20.7, 19.0}}, identifier: 'exclamationmark.triangle', label: 'Peringatan' <AX element pid: 32614, elementOrHash.elementID: 4421472640.41>
+                            StaticText, 0x115b80c80, {{56.0, 180.7}, {114.7, 18.0}}, label: 'Catatan metode' <AX element pid: 32614, elementOrHash.elementID: 4421473088.42>
+                            StaticText, 0x115b80dc0, {{56.0, 202.7}, {294.7, 33.7}}, label: 'Metode lama dari lembar kerja—belum divalidasi secara klinis' <AX element pid: 32614, elementOrHash.elementID: 4421473536.43>
+                          StaticText, 0x115b80f00, {{16.0, 264.3}, {157.0, 33.7}}, label: 'Data pasien' <AX element pid: 32614, elementOrHash.elementID: 4421474432.28>
+                          StaticText, 0x115b81040, {{36.0, 330.0}, {149.7, 24.0}}, label: 'Kelompok pasien' <AX element pid: 32614, elementOrHash.elementID: 4421474880.29>
+                          SegmentedControl, 0x115b81180, {{36.0, 372.7}, {330.0, 31.0}}, identifier: 'calculator.patientGroup' <AX element pid: 32614, elementOrHash.elementID: 4423289088.30>
+                            Button, 0x115b812c0, {{36.0, 372.7}, {82.0, 32.0}}, label: '(P)reterm' <AX element pid: 32614, elementOrHash.elementID: 4601485312.44>
+                            Button, 0x115b81400, {{118.0, 372.7}, {83.0, 32.0}}, label: '(T)erm' <AX element pid: 32614, elementOrHash.elementID: 4601486080.45>
+                            Button, 0x115b81540, {{201.0, 372.7}, {82.0, 32.0}}, label: '(I)nfant', Selected <AX element pid: 32614, elementOrHash.elementID: 4601486848.46>
+                            Button, 0x115b81680, {{283.0, 372.7}, {83.0, 32.0}}, label: '(A)nak' <AX element pid: 32614, elementOrHash.elementID: 4601487616.47>
+                          StaticText, 0x115b817c0, {{36.0, 422.0}, {50.3, 18.0}}, label: '(I)nfant' <AX element pid: 32614, elementOrHash.elementID: 4421475776.31>
+                          StaticText, 0x115b81900, {{36.0, 482.8}, {33.3, 20.3}}, label: 'Usia' <AX element pid: 32614, elementOrHash.elementID: 4421476672.32>
+                          TextField, 0x115b81a40, {{101.3, 479.0}, {68.0, 28.0}}, identifier: 'calculator.age', label: 'Nilai usia', placeholderValue: '0', value: 11 <AX element pid: 32614, elementOrHash.elementID: 4360589056.33>
+                          SegmentedControl, 0x115b81b80, {{179.3, 477.7}, {186.7, 31.0}}, identifier: 'calculator.ageUnit' <AX element pid: 32614, elementOrHash.elementID: 4423293696.34>
+                            Button, 0x115b81cc0, {{179.3, 477.7}, {93.0, 32.0}}, label: '(B)ulan', Selected <AX element pid: 32614, elementOrHash.elementID: 4423294464.48>
+                            Button, 0x115b81e00, {{272.3, 477.7}, {94.0, 32.0}}, label: '(T)ahun' <AX element pid: 32614, elementOrHash.elementID: 4423295232.49>
+                          StaticText, 0x115b81f40, {{36.0, 551.8}, {99.0, 20.3}}, label: 'Tinggi badan' <AX element pid: 32614, elementOrHash.elementID: 4421478464.35>
+                          TextField, 0x115b82080, {{228.3, 548.0}, {104.0, 28.0}}, identifier: 'calculator.height', label: 'Tinggi badan dalam sentimeter', placeholderValue: '0', value: 68 <AX element pid: 32614, elementOrHash.elementID: 4360590336.36>
+                          StaticText, 0x115b821c0, {{36.0, 616.8}, {119.0, 20.3}}, label: 'Serum kreatinin' <AX element pid: 32614, elementOrHash.elementID: 4421480704.37>
+                          TextField, 0x115b82300, {{223.3, 613.0}, {84.3, 28.0}}, identifier: 'calculator.creatinine', label: 'Serum kreatinin dalam miligram per desiliter', placeholderValue: '0,00', value: 0,35 <AX element pid: 32614, elementOrHash.elementID: 4360591616.38>
+                          Other, 0x115b82440, {{16.0, 695.0}, {370.0, 357.3}}, identifier: 'calculator.result' <AX element pid: 32614, elementOrHash.elementID: 4421485440.39>
+                            StaticText, 0x115b82580, {{36.0, 715.0}, {133.0, 24.0}}, label: 'Estimasi e-LFG' <AX element pid: 32614, elementOrHash.elementID: 4421482048.50>
+                            StaticText, 0x115b826c0, {{36.0, 745.0}, {180.0, 76.7}}, label: 'e-LFG, estimasi laju filtrasi glomerulus', value: 87,43 mililiter pe... <AX element pid: 32614, elementOrHash.elementID: 4421482496.51>
+                            StaticText, 0x115b82800, {{36.0, 827.7}, {130.3, 20.3}}, label: 'mL/menit/1,73 m²' <AX element pid: 32614, elementOrHash.elementID: 4421483392.52>
+                            Other, 0x115b82940, {{36.0, 868.0}, {330.0, 1.0}} <AX element pid: 32614, elementOrHash.elementID: 4421483840.53>
+                            StaticText, 0x115b82a80, {{36.0, 889.0}, {256.0, 18.0}}, label: 'Rentang pembanding usia 7–12 bulan' <AX element pid: 32614, elementOrHash.elementID: 4420831872.54>
+                            StaticText, 0x115b82bc0, {{36.0, 913.0}, {149.3, 26.3}}, label: 'Rentang pembanding', value: 84,00 hingga 108,4... <AX element pid: 32614, elementOrHash.elementID: 4420843520.55>
+                            StaticText, 0x115b82d00, {{36.0, 945.3}, {117.3, 18.0}}, label: 'mL/menit/1,73 m²' <AX element pid: 32614, elementOrHash.elementID: 4421467456.56>
+                            Other, 0x115b82e40, {{36.0, 983.3}, {330.0, 1.0}} <AX element pid: 32614, elementOrHash.elementID: 4422012416.57>
+                            Button, 0x115b82f80, {{36.0, 984.3}, {330.0, 48.0}}, identifier: 'calculator.detailsLink', label: 'Rincian perhitungan' <AX element pid: 32614, elementOrHash.elementID: 4421484992.58>
+                              StaticText, 0x115b830c0, {{36.0, 984.3}, {330.0, 48.0}}, label: 'Rincian perhitungan' <AX element pid: 32614, elementOrHash.elementID: 4420881920.59>
+                              Image, 0x115b83200, {{356.0, 1001.0}, {9.0, 15.0}}, identifier: 'chevron.right', label: 'Maju' <AX element pid: 32614, elementOrHash.elementID: 4421484544.60>
+                        Other, 0x115b83340, {{369.0, 116.0}, {30.0, 696.0}}, label: 'Bar gulir vertikal, 2 halaman', value: 0% <AX element pid: 32614, elementOrHash.elementID: 4428308992.24>
+                          Other, 0x115b83480, {{396.0, 119.0}, {3.0, 539.3}} <AX element pid: 32614, elementOrHash.elementID: 4361261440.40>
+                        Other, 0x115b835c0, {{369.0, 116.0}, {30.0, 696.0}}, label: 'Bar gulir vertikal, 2 halaman', value: 0% <AX element pid: 32614, elementOrHash.elementID: 4428308992.24>
+                          Other, 0x115b83700, {{396.0, 119.0}, {3.0, 539.3}} <AX element pid: 32614, elementOrHash.elementID: 4361261440.40>
+              Other, 0x115b83840, {{0.0, 0.0}, {402.0, 874.0}} <AX element pid: 32614, elementOrHash.elementID: 4422339584.12>
+                Other, 0x115b83980, {{0.0, 0.0}, {402.0, 874.0}} <AX element pid: 32614, elementOrHash.elementID: 4422341632.15>

@@ -1,0 +1,4 @@
+Query chain:
+ →Find: Target Application 'com.hardytee.GFRApp'
+  ↪︎Find: Descendants matching type StaticText
+    ↪︎Find: Elements matching predicate '"87,43" IN identifiers'
